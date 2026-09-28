@@ -19,3 +19,6 @@ git add -f RSP/weights/best.pt && git commit -m "weights: rps_gesture 학습 결
 | 파일 | 출처 | 검증 기준 |
 |---|---|---|
 | `best.pt` | `finetune/rps_gesture` (2026-09-22 학습, YOLO26n, 30 epochs, imgsz 640) | val mAP50 0.9775 / test mAP50 0.9341 (`artifacts/deployment_manifest_320.json`) |
+| `best_pi.pt` | 07 노트북 — `best.pt`에서 이어서 Pi 사진 추가학습 (판정 통과 시에만 생성) | Pi 검증 판 정답률·공개 test mAP50 (`artifacts/deployment_manifest_pi_320.json`) |
+
+두 파일을 나란히 두는 동안은 **Pi 실측으로 어느 쪽을 쓸지 정하는 기간**입니다. 결정이 나면 쓰지 않는 쪽을 지우고 커밋하세요. Git 이력에는 남습니다.

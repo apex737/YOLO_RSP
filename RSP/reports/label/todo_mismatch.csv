@@ -1,0 +1,56 @@
+rel_path,gesture_dir,distance_cm,width,height,cropped,box_count,box_count_raw,max_conf,predicted_ids,class_mismatch,label_written
+env1_bright/paper/100/20260923_154620_env1_bright_Paper_gesture_154937_000.jpg,paper,100,640,480,False,1,1,0.3262,[2],True,True
+env1_bright/paper/100/20260923_154620_env1_bright_Paper_gesture_154937_001.jpg,paper,100,640,480,False,1,1,0.0675,[2],True,True
+env1_bright/paper/100/20260923_154620_env1_bright_Paper_gesture_154937_002.jpg,paper,100,640,480,False,1,1,0.4601,[2],True,True
+env1_bright/paper/100/20260923_154620_env1_bright_Paper_gesture_154937_003.jpg,paper,100,640,480,False,1,2,0.3344,[2],True,True
+env1_bright/paper/100/20260923_154620_env1_bright_Paper_gesture_154937_012.jpg,paper,100,640,480,False,1,1,0.1209,[2],True,True
+env1_bright/paper/30/20260923_153618_env1_bright_Paper_gesture_154413_009.jpg,paper,30,640,480,False,1,1,0.1736,[2],True,True
+env1_bright/paper/30/20260923_153618_env1_bright_Paper_gesture_154413_010.jpg,paper,30,640,480,False,1,1,0.2298,[2],True,True
+env1_bright/paper/30/20260923_153618_env1_bright_Paper_gesture_154413_011.jpg,paper,30,640,480,False,1,1,0.026,[2],True,True
+env1_bright/paper/50/20260923_154620_env1_bright_Paper_gesture_154649_001.jpg,paper,50,640,480,False,1,1,0.0123,[2],True,True
+env1_bright/paper/50/20260923_154620_env1_bright_Paper_gesture_154649_003.jpg,paper,50,640,480,False,1,1,0.0782,[2],True,True
+env1_bright/paper/50/20260923_154620_env1_bright_Paper_gesture_154649_009.jpg,paper,50,640,480,False,1,2,0.2515,[2],True,True
+env1_bright/paper/50/20260923_154620_env1_bright_Paper_gesture_154649_011.jpg,paper,50,640,480,False,1,2,0.4651,[2],True,True
+env1_bright/paper/70/20260923_154620_env1_bright_Paper_gesture_154809_010.jpg,paper,70,640,480,False,1,2,0.0337,[2],True,True
+env1_bright/rock/100/20260923_153618_env1_bright_Rock_gesture_154237_006.jpg,rock,100,420,480,True,1,3,0.0818,[0],True,True
+env1_bright/rock/100/20260923_153618_env1_bright_Rock_gesture_154237_007.jpg,rock,100,527,480,True,2,2,0.0314,"[0, 1]",True,True
+env1_bright/rock/100/20260923_153618_env1_bright_Rock_gesture_154237_008.jpg,rock,100,517,480,True,2,2,0.7269,"[1, 0]",True,True
+env1_bright/rock/100/20260923_153618_env1_bright_Rock_gesture_154237_012.jpg,rock,100,532,480,True,1,1,0.0118,[0],True,True
+env1_bright/rock/100/20260923_153618_env1_bright_Rock_gesture_154237_013.jpg,rock,100,527,480,True,2,2,0.0558,"[0, 0]",True,True
+env1_bright/rock/30/20260923_153618_env1_bright_Rock_gesture_153815_012.jpg,rock,30,640,480,False,1,2,0.1294,[2],True,True
+env1_bright/rock/50/20260923_153618_env1_bright_Rock_gesture_153941_000.jpg,rock,50,640,480,False,3,7,0.7462,"[2, 0, 2]",True,True
+env1_bright/rock/50/20260923_153618_env1_bright_Rock_gesture_153941_001.jpg,rock,50,640,480,False,3,5,0.2359,"[0, 0, 2]",True,True
+env1_bright/rock/50/20260923_153618_env1_bright_Rock_gesture_153941_002.jpg,rock,50,640,480,False,1,2,0.0178,[2],True,True
+env1_bright/rock/50/20260923_153618_env1_bright_Rock_gesture_153941_003.jpg,rock,50,640,480,False,1,3,0.1467,[2],True,True
+env1_bright/rock/50/20260923_153618_env1_bright_Rock_gesture_153941_004.jpg,rock,50,640,480,False,2,5,0.5089,"[2, 2]",True,True
+env1_bright/rock/50/20260923_153618_env1_bright_Rock_gesture_153941_005.jpg,rock,50,640,480,False,2,6,0.097,"[2, 2]",True,True
+env1_bright/rock/50/20260923_153618_env1_bright_Rock_gesture_153941_006.jpg,rock,50,640,480,False,2,4,0.7402,"[2, 0]",True,True
+env1_bright/rock/50/20260923_153618_env1_bright_Rock_gesture_153941_007.jpg,rock,50,640,480,False,3,7,0.2758,"[2, 0, 2]",True,True
+env1_bright/rock/50/20260923_153618_env1_bright_Rock_gesture_153941_009.jpg,rock,50,640,480,False,1,2,0.1256,[2],True,True
+env1_bright/rock/70/20260923_153618_env1_bright_Rock_gesture_154059_003.jpg,rock,70,640,480,False,1,1,0.0132,[2],True,True
+env1_bright/rock/70/20260923_153618_env1_bright_Rock_gesture_154059_007.jpg,rock,70,640,480,False,1,1,0.0731,[2],True,True
+env1_bright/rock/70/20260923_153618_env1_bright_Rock_gesture_154059_008.jpg,rock,70,640,480,False,1,1,0.014,[2],True,True
+env1_bright/scissors/100/20260923_161936_env1_bright_Scissors_gesture_162015_001.jpg,scissors,100,640,440,True,1,2,0.0142,[0],True,True
+env1_bright/scissors/100/20260923_161936_env1_bright_Scissors_gesture_162015_002.jpg,scissors,100,640,480,False,1,1,0.1551,[0],True,True
+env1_bright/scissors/100/20260923_161936_env1_bright_Scissors_gesture_162015_003.jpg,scissors,100,640,480,False,1,1,0.0133,[0],True,True
+env1_bright/scissors/100/20260923_161936_env1_bright_Scissors_gesture_162015_005.jpg,scissors,100,640,480,False,1,1,0.4006,[0],True,True
+env1_bright/scissors/100/20260923_161936_env1_bright_Scissors_gesture_162015_007.jpg,scissors,100,640,480,False,1,1,0.052,[0],True,True
+env1_bright/scissors/100/20260923_161936_env1_bright_Scissors_gesture_162015_008.jpg,scissors,100,640,480,False,1,1,0.4012,[0],True,True
+env1_bright/scissors/100/20260923_161936_env1_bright_Scissors_gesture_162015_011.jpg,scissors,100,640,480,False,1,2,0.184,[0],True,True
+env1_bright/scissors/100/20260923_161936_env1_bright_Scissors_gesture_162015_012.jpg,scissors,100,640,480,False,1,1,0.1311,[0],True,True
+env1_bright/scissors/100/20260923_161936_env1_bright_Scissors_gesture_162015_013.jpg,scissors,100,640,480,False,1,1,0.06,[0],True,True
+env1_bright/scissors/30/20260923_154620_env1_bright_Scissors_gesture_155056_002.jpg,scissors,30,640,480,False,1,1,0.0225,[1],True,True
+env1_bright/scissors/30/20260923_154620_env1_bright_Scissors_gesture_155056_003.jpg,scissors,30,640,480,False,1,1,0.0719,[0],True,True
+env1_bright/scissors/30/20260923_154620_env1_bright_Scissors_gesture_155056_009.jpg,scissors,30,640,480,False,1,4,0.2174,[0],True,True
+env1_bright/scissors/30/20260923_154620_env1_bright_Scissors_gesture_155056_013.jpg,scissors,30,640,480,False,1,3,0.3716,[0],True,True
+env1_bright/scissors/50/20260923_154620_env1_bright_Scissors_gesture_155215_000.jpg,scissors,50,640,480,False,1,2,0.7819,[0],True,True
+env1_bright/scissors/50/20260923_154620_env1_bright_Scissors_gesture_155215_001.jpg,scissors,50,640,480,False,1,2,0.8365,[0],True,True
+env1_bright/scissors/50/20260923_154620_env1_bright_Scissors_gesture_155215_002.jpg,scissors,50,640,480,False,1,2,0.8332,[0],True,True
+env1_bright/scissors/50/20260923_154620_env1_bright_Scissors_gesture_155215_003.jpg,scissors,50,640,480,False,1,2,0.1839,[0],True,True
+env1_bright/scissors/50/20260923_154620_env1_bright_Scissors_gesture_155215_009.jpg,scissors,50,640,480,False,1,2,0.0202,[0],True,True
+env1_bright/scissors/50/20260923_154620_env1_bright_Scissors_gesture_155215_013.jpg,scissors,50,640,480,False,1,2,0.8538,[0],True,True
+env1_bright/scissors/70/20260923_154620_env1_bright_Scissors_gesture_155349_000.jpg,scissors,70,640,480,False,1,1,0.4367,[0],True,True
+env1_bright/scissors/70/20260923_154620_env1_bright_Scissors_gesture_155349_001.jpg,scissors,70,640,480,False,1,3,0.0206,[0],True,True
+env1_bright/scissors/70/20260923_154620_env1_bright_Scissors_gesture_155349_002.jpg,scissors,70,640,480,False,2,3,0.0629,"[2, 0]",True,True
+env1_bright/scissors/70/20260923_154620_env1_bright_Scissors_gesture_155349_008.jpg,scissors,70,640,480,False,1,1,0.1134,[0],True,True
+env1_bright/scissors/70/20260923_154620_env1_bright_Scissors_gesture_155349_010.jpg,scissors,70,640,480,False,1,2,0.0406,[0],True,True
