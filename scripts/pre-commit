@@ -1,0 +1,30 @@
+#!/bin/sh
+# 큰 파일이 실수로 커밋되는 것을 막는다.
+# .gitignore는 "빠뜨린 것"을 막지 못한다. 이 훅은 그 반대편을 막는다.
+#
+# 설치:  ln -sf ../../scripts/pre-commit .git/hooks/pre-commit
+# 우회:  git commit --no-verify   (의도적으로 큰 파일을 올릴 때)
+
+LIMIT_MB=20
+fail=0
+
+for f in $(git diff --cached --name-only --diff-filter=ACM); do
+    [ -f "$f" ] || continue
+    mb=$(du -m "$f" | cut -f1)
+    if [ "$mb" -gt "$LIMIT_MB" ]; then
+        echo "  거부: $f (${mb} MB > ${LIMIT_MB} MB)"
+        fail=1
+    fi
+done
+
+if [ "$fail" = 1 ]; then
+    cat <<'MSG'
+
+커밋을 중단했습니다. 위 파일이 정말 버전 관리 대상인지 확인하세요.
+
+  재생성 가능하면  → .gitignore 에 추가
+  재생성 불가하면  → git commit --no-verify 로 진행
+
+MSG
+    exit 1
+fi

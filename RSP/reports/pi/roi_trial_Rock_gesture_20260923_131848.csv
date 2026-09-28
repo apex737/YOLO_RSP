@@ -1,0 +1,55 @@
+frame_id,expected,condition,roi,decision,correct,best_confidence,detection_count,inference_ms,cpu_temp_c,detections_json
+0,Rock_gesture,baseline_full,0,unknown,False,,0,558.4325550007634,56.965,[]
+0,Rock_gesture,roi_480,480,Rock_gesture,True,0.4888,1,360.4719289996865,57.452,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.4888, ""xyxy_full"": [166.1, 115.9, 386.4, 403.7]}]"
+0,Rock_gesture,roi_320,320,Rock_gesture,True,0.768,1,354.77911599991785,57.939,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.768, ""xyxy_full"": [169.2, 115.4, 382.3, 400.0]}]"
+1,Rock_gesture,baseline_full,0,Rock_gesture,True,0.577,1,363.1205689998751,58.426,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.577, ""xyxy_full"": [185.2, 86.7, 355.4, 280.8]}]"
+1,Rock_gesture,roi_480,480,unknown,False,,0,348.5440820004442,57.939,[]
+1,Rock_gesture,roi_320,320,Rock_gesture,True,0.7351,1,351.4933869992092,57.939,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.7351, ""xyxy_full"": [171.6, 89.8, 358.6, 376.5]}]"
+2,Rock_gesture,baseline_full,0,Rock_gesture,True,0.874,1,348.12986200086016,59.887,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.874, ""xyxy_full"": [201.3, 87.3, 351.2, 264.7]}]"
+2,Rock_gesture,roi_480,480,unknown,False,,0,355.39305900056206,58.913,[]
+2,Rock_gesture,roi_320,320,Rock_gesture,True,0.4784,1,350.54414899968833,58.913,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.4784, ""xyxy_full"": [180.3, 88.7, 350.0, 333.3]}]"
+3,Rock_gesture,baseline_full,0,Rock_gesture,True,0.8887,1,363.38690199954726,60.374,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.8887, ""xyxy_full"": [191.4, 88.2, 331.4, 261.1]}]"
+3,Rock_gesture,roi_480,480,unknown,False,,0,351.64535000149044,59.4,[]
+3,Rock_gesture,roi_320,320,Rock_gesture,True,0.4825,1,347.11614399930113,58.913,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.4825, ""xyxy_full"": [180.1, 89.2, 330.1, 349.3]}]"
+4,Rock_gesture,baseline_full,0,Rock_gesture,True,0.8645,1,345.6474820013682,59.887,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.8645, ""xyxy_full"": [195.5, 93.9, 329.1, 247.2]}]"
+4,Rock_gesture,roi_480,480,Rock_gesture,True,0.5662,1,353.96010099975683,60.861,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.5662, ""xyxy_full"": [195.4, 95.6, 328.7, 247.0]}]"
+4,Rock_gesture,roi_320,320,Rock_gesture,True,0.4378,1,451.41072499973234,59.4,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.4378, ""xyxy_full"": [184.8, 95.0, 328.2, 352.3]}]"
+5,Rock_gesture,baseline_full,0,Rock_gesture,True,0.8169,1,454.7569719998137,59.887,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.8169, ""xyxy_full"": [196.6, 97.7, 322.3, 251.0]}]"
+5,Rock_gesture,roi_480,480,unknown,False,,0,351.558775999365,59.4,[]
+5,Rock_gesture,roi_320,320,Rock_gesture,True,0.3118,1,346.1372389992903,60.374,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.3118, ""xyxy_full"": [185.9, 97.7, 321.0, 357.2]}]"
+6,Rock_gesture,baseline_full,0,Rock_gesture,True,0.6824,1,360.83387399958156,59.887,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.6824, ""xyxy_full"": [190.6, 100.7, 316.1, 251.2]}]"
+6,Rock_gesture,roi_480,480,unknown,False,,0,357.7575879990036,60.374,[]
+6,Rock_gesture,roi_320,320,Rock_gesture,True,0.2533,1,359.90711799968267,60.861,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.2533, ""xyxy_full"": [181.3, 102.7, 314.9, 363.6]}]"
+7,Rock_gesture,baseline_full,0,Rock_gesture,True,0.7559,1,353.5329730002559,60.861,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.7559, ""xyxy_full"": [191.4, 101.3, 316.1, 255.3]}]"
+7,Rock_gesture,roi_480,480,unknown,False,,0,349.3987840010959,60.861,[]
+7,Rock_gesture,roi_320,320,Rock_gesture,True,0.2819,1,344.57820799980254,60.861,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.2819, ""xyxy_full"": [182.6, 102.4, 316.5, 361.6]}]"
+8,Rock_gesture,baseline_full,0,Rock_gesture,True,0.7178,1,355.3382080008305,60.861,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.7178, ""xyxy_full"": [196.8, 99.3, 324.7, 250.9]}]"
+8,Rock_gesture,roi_480,480,unknown,False,,0,362.64545999983966,60.374,[]
+8,Rock_gesture,roi_320,320,Rock_gesture,True,0.2684,1,355.4092809990834,61.835,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.2684, ""xyxy_full"": [187.5, 100.7, 323.6, 366.5]}]"
+9,Rock_gesture,baseline_full,0,Rock_gesture,True,0.7874,1,350.7918340001197,60.374,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.7874, ""xyxy_full"": [200.6, 98.3, 328.6, 253.6]}]"
+9,Rock_gesture,roi_480,480,unknown,False,,0,351.5090179989784,61.835,[]
+9,Rock_gesture,roi_320,320,unknown,False,,0,471.4597110014438,60.374,[]
+10,Rock_gesture,baseline_full,0,Rock_gesture,True,0.3314,1,405.1210710003943,61.835,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.3314, ""xyxy_full"": [192.4, 99.7, 320.5, 258.3]}]"
+10,Rock_gesture,roi_480,480,unknown,False,,0,345.1697979999153,60.861,[]
+10,Rock_gesture,roi_320,320,Rock_gesture,True,0.2993,1,352.64731000097527,61.348,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.2993, ""xyxy_full"": [166.3, 101.1, 320.1, 371.3]}]"
+11,Rock_gesture,baseline_full,0,Rock_gesture,True,0.7877,1,365.89454199929605,61.348,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.7877, ""xyxy_full"": [193.5, 98.2, 322.7, 255.5]}]"
+11,Rock_gesture,roi_480,480,unknown,False,,0,345.22602100150834,60.374,[]
+11,Rock_gesture,roi_320,320,Rock_gesture,True,0.2814,1,380.0789549986803,61.835,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.2814, ""xyxy_full"": [178.0, 98.0, 322.2, 363.5]}]"
+12,Rock_gesture,baseline_full,0,Rock_gesture,True,0.6136,1,348.43580599954294,60.861,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.6136, ""xyxy_full"": [191.7, 95.4, 322.2, 252.5]}]"
+12,Rock_gesture,roi_480,480,unknown,False,,0,354.9453209998319,62.322,[]
+12,Rock_gesture,roi_320,320,Rock_gesture,True,0.3914,1,355.05258000011963,60.861,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.3914, ""xyxy_full"": [167.0, 95.8, 321.8, 362.5]}]"
+13,Rock_gesture,baseline_full,0,Rock_gesture,True,0.6778,1,353.26330799944117,62.322,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.6778, ""xyxy_full"": [180.1, 103.2, 312.3, 269.9]}]"
+13,Rock_gesture,roi_480,480,unknown,False,,0,350.40257700165967,61.835,[]
+13,Rock_gesture,roi_320,320,Rock_gesture,True,0.4986,1,362.93553299947234,61.835,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.4986, ""xyxy_full"": [174.3, 103.6, 311.5, 357.2]}]"
+14,Rock_gesture,baseline_full,0,unknown,False,,0,338.99122799994075,62.322,[]
+14,Rock_gesture,roi_480,480,unknown,False,,0,346.8826080006693,62.322,[]
+14,Rock_gesture,roi_320,320,Rock_gesture,True,0.5619,1,410.02929599926574,61.835,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.5619, ""xyxy_full"": [160.0, 80.1, 330.7, 356.0]}]"
+15,Rock_gesture,baseline_full,0,unknown,False,,0,492.3494539998501,62.322,[]
+15,Rock_gesture,roi_480,480,unknown,False,,0,346.3443880009436,62.809,[]
+15,Rock_gesture,roi_320,320,Rock_gesture,True,0.4209,1,355.7243369996286,61.835,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.4209, ""xyxy_full"": [163.1, 80.2, 365.2, 330.3]}]"
+16,Rock_gesture,baseline_full,0,unknown,False,,0,353.2214929982729,62.322,[]
+16,Rock_gesture,roi_480,480,unknown,False,,0,349.7248759995273,60.861,[]
+16,Rock_gesture,roi_320,320,Rock_gesture,True,0.7,1,350.07104099895514,62.809,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.7, ""xyxy_full"": [160.0, 80.1, 373.6, 328.3]}]"
+17,Rock_gesture,baseline_full,0,unknown,False,,0,345.4190020001988,62.322,[]
+17,Rock_gesture,roi_480,480,unknown,False,,0,353.9400650006428,61.835,[]
+17,Rock_gesture,roi_320,320,Rock_gesture,True,0.5725,1,353.11940099927597,61.835,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.5725, ""xyxy_full"": [162.1, 80.2, 365.1, 323.9]}]"

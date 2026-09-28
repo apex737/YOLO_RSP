@@ -1,0 +1,16 @@
+{
+  "model_dir": "artifacts/rps_yolo26n_640_ncnn_model",
+  "source_weights": "runs/detect/finetune/rps_gesture/weights/best.pt",
+  "model_format": "ncnn_fp32",
+  "imgsz": 640,
+  "confidence": 0.25,
+  "class_names": [
+    "Paper_gesture",
+    "Rock_gesture",
+    "Scissors_gesture"
+  ],
+  "ultralytics_version": "8.4.69",
+  "validation": null,
+  "test": null,
+  "note": "640 재export. 320에서 보자기가 거리에 따라 탐지 실패(탐지 0개 89.7%)하는 문제의 해상도 가설 검증용. PC 정확도 재측정은 데이터셋이 없어 미실시."
+}

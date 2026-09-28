@@ -1,0 +1,32 @@
+{
+  "model_dir": "artifacts/rps_yolo26n_320_ncnn_model",
+  "source_weights": "runs/detect/finetune/rps_gesture/weights/best.pt",
+  "model_format": "ncnn_fp32",
+  "imgsz": 320,
+  "confidence": 0.25,
+  "class_names": [
+    "Paper_gesture",
+    "Rock_gesture",
+    "Scissors_gesture"
+  ],
+  "ultralytics_version": "8.4.69",
+  "validation": {
+    "label": "NCNN_FP32_320",
+    "split": "val",
+    "imgsz": 320,
+    "precision": 0.9513119215472523,
+    "recall": 0.9569777305418549,
+    "mAP50": 0.9775104711023306,
+    "mAP50-95": 0.7680414779981452
+  },
+  "test": {
+    "label": "SELECTED_NCNN_FP32_320",
+    "split": "test",
+    "imgsz": 320,
+    "precision": 0.9178816016188573,
+    "recall": 0.8984148482657126,
+    "mAP50": 0.9340733294941467,
+    "mAP50-95": 0.7350953510815483
+  },
+  "note": "PC 공개 데이터 결과. Pi Camera 실환경 결과는 03 노트북에서 별도 측정."
+}

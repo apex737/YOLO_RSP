@@ -1,0 +1,190 @@
+frame_id,expected,condition,roi,decision,correct,best_confidence,detection_count,inference_ms,cpu_temp_c,detections_json
+0,Scissors_gesture,baseline_full,0,unknown,False,,0,108.4388620001846,61.835,[]
+0,Scissors_gesture,roi_480,480,unknown,False,,0,100.41014299895323,60.861,[]
+0,Scissors_gesture,roi_320,320,unknown,False,,0,97.71816399916133,61.835,[]
+1,Scissors_gesture,baseline_full,0,unknown,False,,0,109.16265300147643,62.809,[]
+1,Scissors_gesture,roi_480,480,unknown,False,,0,101.96490999987873,60.861,[]
+1,Scissors_gesture,roi_320,320,unknown,False,,0,91.1284900012106,62.809,[]
+2,Scissors_gesture,baseline_full,0,unknown,False,,0,92.60609000011755,61.835,[]
+2,Scissors_gesture,roi_480,480,unknown,False,,0,92.32866700040177,61.348,[]
+2,Scissors_gesture,roi_320,320,unknown,False,,0,100.04951700102538,62.809,[]
+3,Scissors_gesture,baseline_full,0,unknown,False,,0,89.78420499988715,62.322,[]
+3,Scissors_gesture,roi_480,480,unknown,False,,0,92.64148000147543,62.322,[]
+3,Scissors_gesture,roi_320,320,unknown,False,,0,93.19551200132992,63.783,[]
+4,Scissors_gesture,baseline_full,0,Scissors_gesture,True,0.2586,1,91.67137499935052,62.322,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.2586, ""xyxy_full"": [212.7, 203.4, 338.5, 283.2]}]"
+4,Scissors_gesture,roi_480,480,unknown,False,,0,92.35733400055324,63.296,[]
+4,Scissors_gesture,roi_320,320,unknown,False,,0,88.38804799961508,62.322,[]
+5,Scissors_gesture,baseline_full,0,unknown,False,,0,92.78262600128073,63.296,[]
+5,Scissors_gesture,roi_480,480,unknown,False,,0,96.04326899898297,63.296,[]
+5,Scissors_gesture,roi_320,320,unknown,False,,0,95.69575400018948,61.835,[]
+6,Scissors_gesture,baseline_full,0,unknown,False,,0,104.45983700083161,62.809,[]
+6,Scissors_gesture,roi_480,480,unknown,False,,0,94.5752990010078,63.296,[]
+6,Scissors_gesture,roi_320,320,unknown,False,,0,99.61426100016979,63.296,[]
+7,Scissors_gesture,baseline_full,0,unknown,False,,0,91.79615299944999,62.809,[]
+7,Scissors_gesture,roi_480,480,unknown,False,,0,98.97845100022096,62.809,[]
+7,Scissors_gesture,roi_320,320,unknown,False,,0,116.07813999944483,63.296,[]
+8,Scissors_gesture,baseline_full,0,unknown,False,,0,89.8618160008482,63.783,[]
+8,Scissors_gesture,roi_480,480,unknown,False,,0,94.06626599957235,63.783,[]
+8,Scissors_gesture,roi_320,320,unknown,False,,0,96.68391400009568,63.783,[]
+9,Scissors_gesture,baseline_full,0,unknown,False,,0,99.18339499927242,62.322,[]
+9,Scissors_gesture,roi_480,480,unknown,False,,0,105.42360799991002,64.757,[]
+9,Scissors_gesture,roi_320,320,unknown,False,,0,90.18090599965944,63.296,[]
+10,Scissors_gesture,baseline_full,0,unknown,False,,0,97.71518300112803,63.783,[]
+10,Scissors_gesture,roi_480,480,unknown,False,,0,93.73774999949092,63.783,[]
+10,Scissors_gesture,roi_320,320,unknown,False,,0,88.2859390003432,63.296,[]
+11,Scissors_gesture,baseline_full,0,unknown,False,,0,112.19855900162656,63.783,[]
+11,Scissors_gesture,roi_480,480,unknown,False,,0,91.9472269997641,63.783,[]
+11,Scissors_gesture,roi_320,320,unknown,False,,0,93.99754500009294,62.809,[]
+12,Scissors_gesture,baseline_full,0,unknown,False,,0,100.02987100051541,64.757,[]
+12,Scissors_gesture,roi_480,480,unknown,False,,0,90.40029300012975,64.27,[]
+12,Scissors_gesture,roi_320,320,unknown,False,,0,89.31826500156603,64.27,[]
+13,Scissors_gesture,baseline_full,0,unknown,False,,0,92.56403700055671,63.783,[]
+13,Scissors_gesture,roi_480,480,unknown,False,,0,100.48358899985033,64.757,[]
+13,Scissors_gesture,roi_320,320,unknown,False,,0,88.7506030012446,64.27,[]
+14,Scissors_gesture,baseline_full,0,unknown,False,,0,94.17941499850713,63.783,[]
+14,Scissors_gesture,roi_480,480,unknown,False,,0,90.67295900058525,64.757,[]
+14,Scissors_gesture,roi_320,320,unknown,False,,0,290.51350000008824,62.322,[]
+15,Scissors_gesture,baseline_full,0,unknown,False,,0,97.41537300033087,65.244,[]
+15,Scissors_gesture,roi_480,480,unknown,False,,0,94.64692900110094,63.783,[]
+15,Scissors_gesture,roi_320,320,unknown,False,,0,89.9597609986813,63.783,[]
+16,Scissors_gesture,baseline_full,0,unknown,False,,0,122.98596199980238,63.783,[]
+16,Scissors_gesture,roi_480,480,unknown,False,,0,90.15109299980395,64.757,[]
+16,Scissors_gesture,roi_320,320,unknown,False,,0,93.7524740002118,64.27,[]
+17,Scissors_gesture,baseline_full,0,unknown,False,,0,106.62556399984169,64.27,[]
+17,Scissors_gesture,roi_480,480,unknown,False,,0,97.17078200083051,63.296,[]
+17,Scissors_gesture,roi_320,320,unknown,False,,0,90.01489100046456,65.244,[]
+18,Scissors_gesture,baseline_full,0,unknown,False,,0,93.47123500083399,65.244,[]
+18,Scissors_gesture,roi_480,480,unknown,False,,0,93.1359229998634,64.757,[]
+18,Scissors_gesture,roi_320,320,unknown,False,,0,87.93397999943409,64.27,[]
+19,Scissors_gesture,baseline_full,0,unknown,False,,0,98.73230700031854,65.244,[]
+19,Scissors_gesture,roi_480,480,unknown,False,,0,92.93644299941661,64.27,[]
+19,Scissors_gesture,roi_320,320,unknown,False,,0,100.72899700026028,64.757,[]
+20,Scissors_gesture,baseline_full,0,Rock_gesture,False,0.2604,1,104.09247200004756,64.757,"[{""class_id"": 1, ""class_name"": ""Rock_gesture"", ""confidence"": 0.2604, ""xyxy_full"": [232.4, 218.5, 348.2, 295.8]}]"
+20,Scissors_gesture,roi_480,480,unknown,False,,0,92.17048600112321,64.27,[]
+20,Scissors_gesture,roi_320,320,unknown,False,,0,89.28693300003943,64.27,[]
+21,Scissors_gesture,baseline_full,0,unknown,False,,0,101.20791999906942,64.27,[]
+21,Scissors_gesture,roi_480,480,unknown,False,,0,104.31815599986294,65.244,[]
+21,Scissors_gesture,roi_320,320,unknown,False,,0,90.00590899995586,64.27,[]
+22,Scissors_gesture,baseline_full,0,unknown,False,,0,100.24968600009743,63.783,[]
+22,Scissors_gesture,roi_480,480,unknown,False,,0,106.35325200018997,63.783,[]
+22,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.3809,1,92.331744999683,64.27,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.3809, ""xyxy_full"": [218.7, 189.6, 378.3, 310.4]}]"
+23,Scissors_gesture,baseline_full,0,unknown,False,,0,93.32123799867986,64.757,[]
+23,Scissors_gesture,roi_480,480,unknown,False,,0,99.25176800061308,65.244,[]
+23,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.4399,1,90.33272300075623,65.244,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.4399, ""xyxy_full"": [225.6, 186.6, 385.8, 303.7]}]"
+24,Scissors_gesture,baseline_full,0,unknown,False,,0,90.6637749994843,65.244,[]
+24,Scissors_gesture,roi_480,480,unknown,False,,0,104.41337799966277,65.731,[]
+24,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.2772,1,89.9114109997754,64.27,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.2772, ""xyxy_full"": [224.7, 187.0, 383.7, 305.0]}]"
+25,Scissors_gesture,baseline_full,0,unknown,False,,0,92.00624699951732,65.731,[]
+25,Scissors_gesture,roi_480,480,unknown,False,,0,92.92894499958493,64.757,[]
+25,Scissors_gesture,roi_320,320,unknown,False,,0,94.60206100084179,64.757,[]
+26,Scissors_gesture,baseline_full,0,unknown,False,,0,105.02372600058152,65.244,[]
+26,Scissors_gesture,roi_480,480,unknown,False,,0,103.47781099881104,63.783,[]
+26,Scissors_gesture,roi_320,320,unknown,False,,0,90.57670299989695,65.244,[]
+27,Scissors_gesture,baseline_full,0,unknown,False,,0,93.01036999931966,65.244,[]
+27,Scissors_gesture,roi_480,480,unknown,False,,0,105.21100199912325,65.731,[]
+27,Scissors_gesture,roi_320,320,unknown,False,,0,99.81235700070101,64.757,[]
+28,Scissors_gesture,baseline_full,0,unknown,False,,0,97.18585799964785,65.244,[]
+28,Scissors_gesture,roi_480,480,unknown,False,,0,93.44553400114819,64.757,[]
+28,Scissors_gesture,roi_320,320,unknown,False,,0,87.5777620003646,66.218,[]
+29,Scissors_gesture,baseline_full,0,unknown,False,,0,95.8980720006366,65.244,[]
+29,Scissors_gesture,roi_480,480,unknown,False,,0,101.61612200136005,64.27,[]
+29,Scissors_gesture,roi_320,320,unknown,False,,0,91.63351000097464,65.244,[]
+30,Scissors_gesture,baseline_full,0,unknown,False,,0,95.76768399892899,65.244,[]
+30,Scissors_gesture,roi_480,480,unknown,False,,0,222.26202999991074,65.244,[]
+30,Scissors_gesture,roi_320,320,unknown,False,,0,157.52150700063794,65.244,[]
+31,Scissors_gesture,baseline_full,0,unknown,False,,0,103.98960400016222,64.757,[]
+31,Scissors_gesture,roi_480,480,unknown,False,,0,90.19996600000013,65.731,[]
+31,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.505,1,93.74558799936494,65.244,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.505, ""xyxy_full"": [219.8, 191.6, 403.2, 324.8]}]"
+32,Scissors_gesture,baseline_full,0,unknown,False,,0,88.84475400009251,65.244,[]
+32,Scissors_gesture,roi_480,480,unknown,False,,0,93.02103800109762,65.731,[]
+32,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.4599,1,90.08415300013439,65.244,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.4599, ""xyxy_full"": [216.3, 191.1, 407.1, 327.3]}]"
+33,Scissors_gesture,baseline_full,0,unknown,False,,0,90.58418499989784,65.244,[]
+33,Scissors_gesture,roi_480,480,unknown,False,,0,92.47141199921316,66.218,[]
+33,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.7741,1,95.25546599979862,66.218,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.7741, ""xyxy_full"": [217.9, 197.5, 410.6, 333.6]}]"
+34,Scissors_gesture,baseline_full,0,unknown,False,,0,89.47136000097089,66.218,[]
+34,Scissors_gesture,roi_480,480,unknown,False,,0,100.34987300059584,66.218,[]
+34,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.3045,1,90.79499899962684,65.731,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.3045, ""xyxy_full"": [219.1, 195.4, 414.6, 335.8]}]"
+35,Scissors_gesture,baseline_full,0,unknown,False,,0,91.09540399913385,65.731,[]
+35,Scissors_gesture,roi_480,480,unknown,False,,0,90.39250199930393,66.705,[]
+35,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.6362,1,93.4118130007846,64.757,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.6362, ""xyxy_full"": [214.0, 192.4, 414.4, 337.8]}]"
+36,Scissors_gesture,baseline_full,0,unknown,False,,0,120.25446699954045,66.705,[]
+36,Scissors_gesture,roi_480,480,unknown,False,,0,91.91915699921083,65.244,[]
+36,Scissors_gesture,roi_320,320,unknown,False,,0,91.33086499969068,66.705,[]
+37,Scissors_gesture,baseline_full,0,unknown,False,,0,88.9270679999754,66.705,[]
+37,Scissors_gesture,roi_480,480,unknown,False,,0,93.71319999991101,65.731,[]
+37,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.2759,1,91.85402799994336,65.731,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.2759, ""xyxy_full"": [211.4, 193.6, 427.6, 357.9]}]"
+38,Scissors_gesture,baseline_full,0,Scissors_gesture,True,0.3609,1,90.71379600027285,64.757,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.3609, ""xyxy_full"": [211.2, 199.9, 430.4, 359.7]}]"
+38,Scissors_gesture,roi_480,480,unknown,False,,0,91.71540000170353,66.218,[]
+38,Scissors_gesture,roi_320,320,unknown,False,,0,143.0953569997655,65.244,[]
+39,Scissors_gesture,baseline_full,0,Scissors_gesture,True,0.4304,1,93.3224260006682,66.218,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.4304, ""xyxy_full"": [214.1, 200.3, 430.7, 354.5]}]"
+39,Scissors_gesture,roi_480,480,unknown,False,,0,92.00815799886186,67.192,[]
+39,Scissors_gesture,roi_320,320,unknown,False,,0,90.32218799984548,65.244,[]
+40,Scissors_gesture,baseline_full,0,unknown,False,,0,93.77875499922084,66.218,[]
+40,Scissors_gesture,roi_480,480,unknown,False,,0,102.4620620009955,66.218,[]
+40,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.4654,1,89.88426600080857,65.244,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.4654, ""xyxy_full"": [207.1, 187.5, 427.5, 387.3]}]"
+41,Scissors_gesture,baseline_full,0,unknown,False,,0,111.28179400111549,65.731,[]
+41,Scissors_gesture,roi_480,480,unknown,False,,0,109.65399099950446,66.705,[]
+41,Scissors_gesture,roi_320,320,unknown,False,,0,87.63433900094242,65.731,[]
+42,Scissors_gesture,baseline_full,0,unknown,False,,0,95.117560998915,66.218,[]
+42,Scissors_gesture,roi_480,480,unknown,False,,0,91.96828799940704,66.218,[]
+42,Scissors_gesture,roi_320,320,unknown,False,,0,89.37784400040982,66.218,[]
+43,Scissors_gesture,baseline_full,0,unknown,False,,0,93.59640600087005,66.218,[]
+43,Scissors_gesture,roi_480,480,unknown,False,,0,110.86483500002942,66.218,[]
+43,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.3647,1,88.99923600074544,65.731,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.3647, ""xyxy_full"": [205.1, 191.0, 431.6, 398.7]}]"
+44,Scissors_gesture,baseline_full,0,unknown,False,,0,102.76063400124258,65.731,[]
+44,Scissors_gesture,roi_480,480,unknown,False,,0,98.7706830001116,66.705,[]
+44,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.4498,1,98.12796599908324,67.192,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.4498, ""xyxy_full"": [206.9, 181.5, 430.2, 394.0]}]"
+45,Scissors_gesture,baseline_full,0,Scissors_gesture,True,0.77,1,91.28901599979145,66.705,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.77, ""xyxy_full"": [198.3, 167.3, 436.4, 364.4]}]"
+45,Scissors_gesture,roi_480,480,unknown,False,,0,93.09261400085234,66.218,[]
+45,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.7029,1,113.47715000010794,66.218,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.7029, ""xyxy_full"": [196.8, 167.9, 435.8, 395.6]}]"
+46,Scissors_gesture,baseline_full,0,Scissors_gesture,True,0.8691,1,284.99066999938805,65.244,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.8691, ""xyxy_full"": [188.9, 139.2, 445.1, 354.1]}]"
+46,Scissors_gesture,roi_480,480,Scissors_gesture,True,0.3195,1,92.79572699961136,65.731,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.3195, ""xyxy_full"": [189.7, 139.1, 439.5, 353.4]}]"
+46,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.7743,1,103.93840399956389,66.218,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.7743, ""xyxy_full"": [186.3, 138.6, 438.9, 396.3]}]"
+47,Scissors_gesture,baseline_full,0,Scissors_gesture,True,0.8568,1,91.64834700095525,66.218,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.8568, ""xyxy_full"": [186.2, 131.3, 448.9, 351.8]}]"
+47,Scissors_gesture,roi_480,480,Scissors_gesture,True,0.4046,1,92.9315969988238,66.218,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.4046, ""xyxy_full"": [186.2, 131.3, 445.4, 341.0]}]"
+47,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.6117,1,95.08997000011732,66.218,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.6117, ""xyxy_full"": [184.2, 129.3, 438.8, 392.4]}]"
+48,Scissors_gesture,baseline_full,0,Scissors_gesture,True,0.7534,2,92.57224699831568,67.192,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.7534, ""xyxy_full"": [185.5, 129.6, 449.4, 350.2]}, {""class_id"": 0, ""class_name"": ""Paper_gesture"", ""confidence"": 0.2941, ""xyxy_full"": [185.9, 132.0, 451.1, 350.7]}]"
+48,Scissors_gesture,roi_480,480,Scissors_gesture,True,0.2938,1,91.85358600007021,66.218,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.2938, ""xyxy_full"": [186.5, 130.4, 445.6, 341.7]}]"
+48,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.6126,1,95.24306200000865,65.731,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.6126, ""xyxy_full"": [185.8, 126.8, 443.0, 394.8]}]"
+49,Scissors_gesture,baseline_full,0,Scissors_gesture,True,0.6091,2,98.05717100061884,66.218,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.6091, ""xyxy_full"": [188.1, 128.6, 451.8, 346.9]}, {""class_id"": 0, ""class_name"": ""Paper_gesture"", ""confidence"": 0.4823, ""xyxy_full"": [188.9, 129.8, 454.7, 347.5]}]"
+49,Scissors_gesture,roi_480,480,unknown,False,,0,93.08607799903257,66.218,[]
+49,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.2616,1,91.19836899844813,66.218,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.2616, ""xyxy_full"": [184.5, 125.4, 447.1, 394.5]}]"
+50,Scissors_gesture,baseline_full,0,Scissors_gesture,True,0.7629,2,92.76043099998788,66.705,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.7629, ""xyxy_full"": [190.9, 129.7, 452.3, 347.0]}, {""class_id"": 0, ""class_name"": ""Paper_gesture"", ""confidence"": 0.4578, ""xyxy_full"": [190.5, 131.2, 455.1, 347.6]}]"
+50,Scissors_gesture,roi_480,480,Scissors_gesture,True,0.2774,1,92.41336099876207,66.218,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.2774, ""xyxy_full"": [189.7, 129.5, 450.0, 340.6]}]"
+50,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.3957,1,91.76408799976343,66.218,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.3957, ""xyxy_full"": [186.8, 127.0, 446.1, 393.4]}]"
+51,Scissors_gesture,baseline_full,0,Scissors_gesture,True,0.8209,2,108.42613200111373,66.218,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.8209, ""xyxy_full"": [192.9, 129.1, 453.8, 347.3]}, {""class_id"": 0, ""class_name"": ""Paper_gesture"", ""confidence"": 0.2944, ""xyxy_full"": [192.1, 130.1, 456.6, 347.7]}]"
+51,Scissors_gesture,roi_480,480,Scissors_gesture,True,0.683,1,90.16837699891767,66.705,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.683, ""xyxy_full"": [191.1, 128.2, 452.9, 341.7]}]"
+51,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.5118,1,92.70067299985385,66.218,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.5118, ""xyxy_full"": [187.4, 126.8, 451.8, 393.7]}]"
+52,Scissors_gesture,baseline_full,0,Scissors_gesture,True,0.8687,2,92.46015700045973,66.218,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.8687, ""xyxy_full"": [193.1, 130.0, 458.2, 349.5]}, {""class_id"": 0, ""class_name"": ""Paper_gesture"", ""confidence"": 0.2685, ""xyxy_full"": [192.4, 131.2, 460.8, 350.1]}]"
+52,Scissors_gesture,roi_480,480,Scissors_gesture,True,0.6427,1,94.73697300018102,66.705,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.6427, ""xyxy_full"": [192.7, 129.7, 453.0, 346.6]}]"
+52,Scissors_gesture,roi_320,320,unknown,False,,0,89.35418000146456,66.705,[]
+53,Scissors_gesture,baseline_full,0,Scissors_gesture,True,0.8656,1,94.23188400069193,65.731,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.8656, ""xyxy_full"": [193.3, 130.4, 457.4, 349.5]}]"
+53,Scissors_gesture,roi_480,480,Scissors_gesture,True,0.7222,1,91.8316989991581,65.731,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.7222, ""xyxy_full"": [192.2, 130.7, 455.6, 347.1]}]"
+53,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.3349,1,93.49079799903848,65.731,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.3349, ""xyxy_full"": [190.3, 128.6, 455.0, 392.1]}]"
+54,Scissors_gesture,baseline_full,0,Scissors_gesture,True,0.8573,1,91.06140800031426,67.679,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.8573, ""xyxy_full"": [198.0, 132.4, 458.9, 351.4]}]"
+54,Scissors_gesture,roi_480,480,Scissors_gesture,True,0.8119,1,100.00486100034323,67.192,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.8119, ""xyxy_full"": [195.1, 135.4, 456.0, 350.8]}]"
+54,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.4562,1,92.96202299992729,66.218,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.4562, ""xyxy_full"": [193.9, 131.4, 453.7, 392.2]}]"
+55,Scissors_gesture,baseline_full,0,Scissors_gesture,True,0.8922,1,92.62258200033102,67.192,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.8922, ""xyxy_full"": [204.9, 131.1, 465.4, 351.0]}]"
+55,Scissors_gesture,roi_480,480,Scissors_gesture,True,0.8818,1,93.32876199914608,67.192,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.8818, ""xyxy_full"": [203.7, 131.4, 461.6, 350.2]}]"
+55,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.771,1,89.37123499890731,66.705,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.771, ""xyxy_full"": [201.9, 130.3, 462.8, 396.1]}]"
+56,Scissors_gesture,baseline_full,0,Scissors_gesture,True,0.8503,1,103.26928200083785,65.244,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.8503, ""xyxy_full"": [206.1, 137.0, 469.2, 357.6]}]"
+56,Scissors_gesture,roi_480,480,Scissors_gesture,True,0.8229,1,91.26936899883731,66.218,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.8229, ""xyxy_full"": [203.1, 138.0, 462.2, 356.1]}]"
+56,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.668,1,98.11711700058368,67.192,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.668, ""xyxy_full"": [203.0, 137.2, 462.5, 398.0]}]"
+57,Scissors_gesture,baseline_full,0,Scissors_gesture,True,0.8,1,98.32120700048108,66.705,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.8, ""xyxy_full"": [206.7, 138.0, 461.4, 355.5]}]"
+57,Scissors_gesture,roi_480,480,Scissors_gesture,True,0.833,1,94.32962499886344,67.192,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.833, ""xyxy_full"": [202.7, 141.4, 453.3, 354.5]}]"
+57,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.6939,1,90.2749880006013,66.705,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.6939, ""xyxy_full"": [202.5, 138.8, 457.0, 397.1]}]"
+58,Scissors_gesture,baseline_full,0,Scissors_gesture,True,0.8085,2,93.40963300019212,66.705,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.8085, ""xyxy_full"": [204.3, 134.5, 446.2, 343.3]}, {""class_id"": 0, ""class_name"": ""Paper_gesture"", ""confidence"": 0.3865, ""xyxy_full"": [200.6, 135.6, 448.4, 343.8]}]"
+58,Scissors_gesture,roi_480,480,Scissors_gesture,True,0.6739,1,91.62845999890123,66.218,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.6739, ""xyxy_full"": [200.8, 138.1, 448.0, 341.7]}]"
+58,Scissors_gesture,roi_320,320,unknown,False,,0,93.29202200024156,66.705,[]
+59,Scissors_gesture,baseline_full,0,Paper_gesture,False,0.6614,2,96.60877500027709,66.218,"[{""class_id"": 0, ""class_name"": ""Paper_gesture"", ""confidence"": 0.6614, ""xyxy_full"": [205.1, 133.8, 436.9, 328.4]}, {""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.2666, ""xyxy_full"": [207.1, 134.0, 437.0, 329.7]}]"
+59,Scissors_gesture,roi_480,480,Scissors_gesture,True,0.8179,1,93.60164899953816,67.192,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.8179, ""xyxy_full"": [203.0, 134.9, 439.1, 332.7]}]"
+59,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.6101,1,91.09003800040227,66.705,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.6101, ""xyxy_full"": [203.0, 131.7, 440.4, 341.2]}]"
+60,Scissors_gesture,baseline_full,0,Scissors_gesture,True,0.4525,1,93.21713399913278,66.218,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.4525, ""xyxy_full"": [214.0, 130.9, 436.0, 315.7]}]"
+60,Scissors_gesture,roi_480,480,Scissors_gesture,True,0.8734,1,101.75872000036179,66.705,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.8734, ""xyxy_full"": [210.4, 132.9, 432.1, 323.8]}]"
+60,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.4072,1,91.9709950012475,67.192,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.4072, ""xyxy_full"": [203.3, 128.5, 428.7, 365.1]}]"
+61,Scissors_gesture,baseline_full,0,Scissors_gesture,True,0.6317,1,128.76611600040633,66.705,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.6317, ""xyxy_full"": [216.9, 132.5, 434.6, 311.1]}]"
+61,Scissors_gesture,roi_480,480,Scissors_gesture,True,0.8748,1,94.34512600091693,66.705,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.8748, ""xyxy_full"": [216.5, 135.6, 430.3, 320.1]}]"
+61,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.4262,1,96.11594700072601,66.705,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.4262, ""xyxy_full"": [209.7, 129.9, 432.1, 381.4]}]"
+62,Scissors_gesture,baseline_full,0,unknown,False,0.3965,2,276.12896600112435,67.192,"[{""class_id"": 0, ""class_name"": ""Paper_gesture"", ""confidence"": 0.3965, ""xyxy_full"": [208.8, 135.4, 429.9, 310.8]}, {""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.3379, ""xyxy_full"": [211.9, 134.0, 429.2, 309.8]}]"
+62,Scissors_gesture,roi_480,480,Scissors_gesture,True,0.7134,1,89.06534999914584,66.705,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.7134, ""xyxy_full"": [209.1, 137.6, 419.7, 314.0]}]"
+62,Scissors_gesture,roi_320,320,Scissors_gesture,True,0.2533,1,92.73143499922298,67.679,"[{""class_id"": 2, ""class_name"": ""Scissors_gesture"", ""confidence"": 0.2533, ""xyxy_full"": [205.9, 134.0, 424.4, 309.4]}]"
