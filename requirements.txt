@@ -1,0 +1,25 @@
+# PC(학습·변환) 환경. 설치: uv venv --python 3.12 && uv pip install -r requirements.txt
+# torch는 CUDA 13.0 빌드를 쓴다. GPU가 없거나 CUDA 버전이 다르면 아래 index 줄을 바꾼다.
+--extra-index-url https://download.pytorch.org/whl/cu130
+
+torch==2.9.1
+torchvision==0.24.1
+ultralytics==8.4.69
+ncnn==1.0.20260526
+pnnx==20260526
+
+numpy==2.5.2
+pandas==3.0.6
+matplotlib==3.11.2
+koreanize-matplotlib==0.1.1
+opencv-python==5.0.0.93
+Pillow==12.3.0
+PyYAML==6.0.3
+
+kaggle==2.2.4
+python-dotenv==1.2.3
+
+ipykernel==7.3.0
+ipywidgets==8.1.9
+jupyter_bbox_widget==0.7.0
+nbstripout==0.9.1

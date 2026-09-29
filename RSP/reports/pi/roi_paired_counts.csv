@@ -1,3 +1,0 @@
-condition,roi_only_correct,baseline_only_correct,both_correct,both_wrong,net_gain
-roi_480,8,58,49,72,-50
-roi_320,26,57,50,54,-31

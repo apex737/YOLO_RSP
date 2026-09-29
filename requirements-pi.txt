@@ -1,0 +1,11 @@
+# Raspberry Pi(03·04·05) 환경. Raspberry Pi OS Bookworm 64-bit 기준.
+#
+#   sudo apt install -y python3-picamera2 python3-opencv python3-venv
+#   python3 -m venv --system-site-packages .venv    # picamera2·opencv는 apt 것을 쓴다
+#   source .venv/bin/activate && pip install -r requirements-pi.txt
+#
+# 03 측정 당시 버전. PC(8.4.69)와 다르다 — 변환은 PC, 추론은 Pi 버전으로 했다.
+ultralytics==8.4.160
+pandas
+matplotlib
+ipykernel

@@ -1,3 +1,0 @@
-condition,gesture_correct_rate,gain_vs_baseline,unknown_rate,net_gain,passed
-roi_480,0.305,-0.269,1.0,-50,False
-roi_320,0.406,-0.168,1.0,-31,False
